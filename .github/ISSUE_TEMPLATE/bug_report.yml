@@ -1,0 +1,49 @@
+name: Bug report
+description: Something in Agent Office doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please don't paste real prompts, transcripts or file paths you'd rather keep private; turn on privacy mode (H) before taking screenshots.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start the server with `node server.js`
+        2. Open http://127.0.0.1:4747
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version
+      placeholder: output of `node --version`
+    validations:
+      required: true
+  - type: input
+    id: claude
+    attributes:
+      label: Claude desktop app version
+      placeholder: Help → About in the Claude app
+  - type: textarea
+    id: logs
+    attributes:
+      label: Server output or browser console errors
+      render: shell

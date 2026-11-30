@@ -1,0 +1,18 @@
+{
+  "projectsRoot": "C:\\Users\\you\\Projects",
+  "showArchived": false,
+  "hiddenRooms": ["old-experiments"],
+  "customRooms": [
+    {
+      "id": "review-team",
+      "name": "Review team",
+      "dir": "C:\\Users\\you\\Projects\\website",
+      "size": "buyuk",
+      "style": "sinif",
+      "agents": [
+        { "title": "Code reviewer", "short": "Reviewer", "role": "Review", "shirt": "#c0569a", "hair": "#5a3a22", "glasses": true },
+        { "title": "Docs writer", "short": "Docs", "role": "Docs", "shirt": "#8a5ac0", "hair": "#2b2b2b" }
+      ]
+    }
+  ]
+}

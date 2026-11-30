@@ -1,0 +1,13 @@
+# Local settings and runtime data (may contain prompts, names and paths)
+config.json
+olaylar.json
+gorevler.json
+*.tmp
+*.log
+
+# OS and editor files
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,32 @@
+{
+  "name": "agent-office",
+  "version": "0.1.0",
+  "description": "A pixel-art office for your Claude desktop sessions: see every agent at a glance and hand out tasks from one screen.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/server.test.js",
+    "check": "node --check server.js && node --check app.js && node --check office.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "ai-agents",
+    "dashboard",
+    "pixel-art",
+    "developer-tools"
+  ],
+  "author": "Ramazan Tunçbilek (https://rtechon.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tuncbilek0/agent-office.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tuncbilek0/agent-office/issues"
+  },
+  "homepage": "https://github.com/tuncbilek0/agent-office#readme"
+}
